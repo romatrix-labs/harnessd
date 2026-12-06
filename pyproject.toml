@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 dependencies = ["pydantic>=2.6"]
 license = "Apache-2.0"
-authors = [{ name = "Rohiit Chaurasiya" }]
+authors = [{ name = "Romatrix Labs", email = "romatrixlabs@gmail.com" }]
 keywords = ["llm", "ai-agents", "harness", "guardrails", "fastapi"]
 classifiers = [
     "Development Status :: 1 - Planning",
